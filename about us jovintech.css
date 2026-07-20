@@ -1,0 +1,199 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:50px;                                
+}
+
+.logo1 ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.logo1 ul a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+.index{
+display:flex;
+align-items:center;
+gap:10px;
+margin-left: 300px;
+font-weight: bold;
+padding: 20px;
+font-size: inherit;
+}
+
+ol{
+display:flex;
+list-style:none;
+gap:25px;
+display: block;
+margin: 5px;
+}
+ol a{
+    text-decoration:none;
+    color:white;
+    
+    font-weight:bold;
+}
+ol li{
+    display: list-item;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+
+button{
+background:#005eff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+text-decoration: none;
+}
+
+.about{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 10%;
+    gap:50px;
+}
+
+.about-text h4{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+.about-text h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    margin-bottom:20px;
+}
+.about-text button a{
+    text-decoration: none;
+    color: white;
+
+}
+
+.about-image img{
+    width:120%;
+    border-radius:10px;
+
+}
+footer{
+    background: #0d47a1;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-section{
+    width: 250px;
+    margin: 10px;
+    text-decoration: none;
+
+}
+
+.footer-section h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+.footer-section a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.footer-bottom{
+    text-align: center;
+    background: #08306b;
+    padding: 15px;
+    margin-top: 20px;\
+    text-decoration: none;
+}
+.footer-quick ul {
+     list-style: none;
+    padding: 0;
+
+
+}
+.footer-quick {
+    color: white;
+    gap: 10px;
+    
+}
+
+.footer-quick h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+.footer-quick ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-quick ul li{
+    margin-bottom: 10px;
+}
+.footer-quick a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-quick a:hover{
+    color: #ffcc00;
+}
+
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+}
+

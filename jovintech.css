@@ -1,0 +1,302 @@
+
+
+.hero{
+height:85vh;
+background:url("an image of evrything of jovintech.jpg");
+background-size:cover;
+background-position:center;
+margin-top: 100px;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding-left:8%;
+color:white;
+}
+
+.overlay h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.overlay p{
+font-size:22px;
+max-width:650px;
+}
+
+.hero-buttons{
+margin-top:30px;
+}
+
+.hero-buttons a{
+display:inline-block;
+background:#005eff;
+color:white;
+padding:14px 25px;
+text-decoration:none;
+border-radius:8px;
+margin-right:10px;
+}
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:50px;
+background:white;
+text-align:center;
+}
+
+.services{
+padding:60px;
+}
+
+.services h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+transition: o.5s;
+}
+.card:hover{
+	transform:translatey(-10%);
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+cursor: pointer;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+text-align:center;
+}
+
+
+
+footer{
+    background: #0d47a1;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-section{
+    width: 250px;
+    margin: 10px;
+
+}
+
+.footer-section h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+.footer-section a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.footer-bottom{
+    text-align: center;
+    background: #08306b;
+    padding: 15px;
+    margin-top: 20px;
+}
+.footer-quick ul {
+     list-style: none;
+    padding: 0;
+
+
+}
+.footer-quick {
+    color: white;
+    gap: 10px;
+    
+}
+
+.footer-quick h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+.footer-quick ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-quick ul li{
+    margin-bottom: 10px;
+}
+.footer-quick a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-quick a:hover{
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:50px;                                
+}
+
+.logo1 ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.logo1 ul a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+.index{
+display:flex;
+align-items:center;
+gap:10px;
+margin-left: 300px;
+font-weight: bold;
+padding: 20px;
+font-size: inherit;
+}
+
+ol{
+display:flex;
+list-style:none;
+gap:25px;
+display: block;
+margin: 5px;
+}
+ol a{
+    text-decoration:none;
+    color:white;
+    
+    font-weight:bold;
+}
+ol li{
+    display: list-item;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+
+button{
+background:#005eff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.about{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 10%;
+    gap:50px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h4{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+.about-text h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#0d47a1;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:120%;
+    border-radius:10px;
+
+}
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+}
+

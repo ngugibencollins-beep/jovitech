@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Services</title>
+    <style>
+        .services{
+    text-align:center;
+    padding:80px 10%;
+    background:#f8f9fa;
+}
+
+.services h4{
+    color:#FFC107;
+    letter-spacing:3px;
+}
+
+.services h1{
+    color:#0A2E5C;
+    font-size:50px;
+    margin:15px 0;
+}
+
+.services p{
+    color:#666;
+    margin-bottom:40px;
+}
+
+.service-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#0A2E5C;
+    margin-bottom:15px;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    text-decoration:none;
+    background:#1E88E5;
+    color:white;
+    border-radius:5px;
+}
+
+.card a:hover{
+    background:#F7941D;
+}
+.card img{
+    width:250px;
+    height:180px;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position: fixed;
+top: 0;
+left: 0;
+width: 90%;
+z-index: 1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:50px;                                
+}
+
+.logo1 ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.logo1 ul a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+.index{
+display:flex;
+align-items:center;
+gap:10px;
+margin-left: 300px;
+font-weight: bold;
+padding: 20px;
+font-size: inherit;
+}
+
+ol{
+display:flex;
+list-style:none;
+gap:25px;
+display: block;
+margin: 5px;
+}
+ol a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+ol li{
+    display: list-item;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+
+button{
+background:#005eff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+footer{
+    background: #0d47a1;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-section{
+    width: 250px;
+    margin: 10px;
+
+}
+.footer-section a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer-section h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+
+
+
+.footer-bottom{
+    text-align: center;
+    background: #08306b;
+    padding: 15px;
+    margin-top: 20px;
+}
+.footer-quick ul {
+     list-style: none;
+    padding: 0;
+
+
+}
+.footer-quick {
+    color: white;
+    gap: 10px;
+    
+}
+
+.footer-quick h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+.footer-quick ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-quick ul li{
+    margin-bottom: 10px;
+}
+.footer-quick a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-quick a:hover{
+    color: #ffcc00;
+}
+
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+}
+    </style>
+</head>
+<body>
+     <nav>
+        <div class="logo">
+            <img src="JOVINTECH LOGO.jpeg" alt="logo">
+            <h2>JOVINTECH</h2>
+        </div>
+        
+<div class="logo1">
+        <ul>
+            <li><a href="jovintech.html">Home</a></li>
+            <li><a href="about us jovintech.html">About Us</a></li>
+            <li><a href="services jovintech.html">Services</a></li>
+            <li><a href="cantact2.html">Contact</a></li>
+        </ul>
+</div>
+        <button>Powering tomorrow.secure today.</button>
+    </nav>
+
+ <section class="services">
+    <h4>OUR SERVICES</h4>
+    <h1>Jovintech Solar & CCTV Solutions</h1>
+    <p>
+        Reliable solar energy and advanced security systems
+        for homes and businesses.
+    </p>
+
+    <div class="service-container">
+
+        <div class="card">
+            <img src="residential house with solar panel.jpg" alt="residential home with solar pannel">
+            <h3>Residential Solar</h3>
+            <p>Solar solutions for homes.</p>
+            <a href="solar-services">Get service</a>
+        </div>
+
+        <div class="card">
+            <img src="solar pannel for business - Copy.jpg" alt="Commercial solar">
+            <h3>Commercial Solar</h3>
+            <p>Power solutions for businesses.</p>
+            <a href="#">Get service</a>
+        </div>
+
+        <div class="card">
+            <img src="cctv installation - Copy.jpg" alt="CCTV installation">
+            <h3>CCTV Installation</h3>
+            <p>Modern surveillance systems.</p>
+            <a href="#">Get service</a>
+        </div>
+
+        <div class="card">
+            <img src="people maintaing solar.webp" alt="maintainance services">
+            <h3>Maintenance Services</h3>
+            <p>Professional system maintenance.</p>
+            <a href="#">Get service</a>
+        </div>
+
+    </div>
+</section>
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>Jovintech</h3>
+            <p>
+                We provide reliable Solar Panel Installation,
+                CCTV Camera Installation, Maintenance and
+                Technical Support services.
+            </p>
+        </div>
+
+        <div class="footer-quick">
+            <h3>Quick Links</h3>
+              <ul>
+              <li>  <a href="#">Home</a> </li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="services jovintech.html">Services</a></li>
+                <li><a href="cantact2.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Our Services</h3>
+            <ul>
+                <li>Solar Panel </li>
+                <li>CCTV camera Installation</li>
+                <li>System Maintenance</li>
+                <li>Technical Support</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>📞 <a href="tel:2547714409966">+254 714409966</p></a>
+            <p>✉️ jovintech@gmail.com</p>
+            <p>📍 Kiambu,Thika,Kenya</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>©2026 Jovintech.</p>
+    </div>
+</footer>
+    
+
+</body>
+</html>
+</body>
+</html>

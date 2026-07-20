@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Jovintech</title>
+	<style>
+		
+        .*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+body{
+background:#f4f4f4;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position: fixed;
+top: 0;
+left: 0;
+width: 90%;
+z-index: 1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:50px;                                
+}
+
+.logo1 ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.logo1 ul a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+.index{
+display:flex;
+align-items:center;
+gap:10px;
+margin-left: 300px;
+font-weight: bold;
+padding: 20px;
+font-size: inherit;
+}
+
+ol{
+display:flex;
+list-style:none;
+gap:25px;
+display: block;
+margin: 5px;
+}
+ol a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+ol li{
+    display: list-item;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+
+button{
+background:#005eff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+.solar-services{
+    text-align:center;
+    padding:60px 20px;
+    background:#f5f7fa;
+}
+
+.solar-services h2{
+    color:#0A2A66;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.solar-services p{
+    color:#555;
+    margin-bottom:40px;
+}
+
+.solar-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.solar-card{
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-top:5px solid black;
+}
+
+.solar-card:hover{
+    transform:translateY(-10px);
+}
+.solar-card img{
+    width:250px;
+    height:150px;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+
+.solar-card h3{
+    color:#0A2A66;
+    margin-bottom:15px;
+}
+
+.solar-card p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.solar-card button{
+    background:#0A2A66;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.solar-card button:hover{
+    background:#F7941D;
+}
+.cctv-services{
+    padding:60px 20px;
+    text-align:center;
+    background:#ffffff;
+}
+
+.cctv-services h2{
+    color:#0A2A66;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.camera-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px ;
+    border-top: 5px solid black;
+}
+
+.camera-card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.camera-card:hover{
+    transform:translateY(-10px);
+}
+
+.camera-card img{
+    width:120px;
+    height:120px;
+    object-fit:;
+    margin-bottom:15px;
+}
+
+.camera-card h3{
+    color:#0A2A66;
+}
+
+.camera-card button{
+    background:#0A2A66;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.camera-card button:hover{
+    background:#F7941D;
+}
+footer{
+    background: #0d47a1;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-section{
+    width: 250px;
+    margin: 10px;
+    text-decoration: none;
+
+}
+
+.footer-section h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+.footer-section a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.footer-bottom{
+    text-align: center;
+    background: #08306b;
+    padding: 15px;
+    margin-top: 20px;\
+    text-decoration: none;
+}
+.footer-quick ul {
+     list-style: none;
+    padding: 0;
+
+
+}
+.footer-quick {
+    color: white;
+    gap: 10px;
+    
+}
+
+.footer-quick h3{
+    color: #ffcc00;
+    margin-bottom: 15px;
+}
+.footer-quick ul{
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-quick ul li{
+    margin-bottom: 10px;
+}
+.footer-quick a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-quick a:hover{
+    color: #ffcc00;
+}
+
+.maintainance-and-support-services{
+    padding:60px 20px;
+    text-align:center;
+    background:#ffffff;
+}
+.maintainance-and-support-services h2{
+    color:#0A2A66;
+    font-size:40px;
+    margin-bottom:10px;
+}
+.maintainance-and-support-services h3{
+    color:#9ACD32;
+    font-size:30px ;
+    margin-bottom:5px ;
+}
+.maintainance-and-support-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px ;
+    border-top: 5px solid black;
+}
+.maintainance-and-support-card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.maintainance-and-support-card:hover{
+    transform:translateY(-10px);
+}
+.maintainance-and-support-card img{
+    width:250px;
+    height:150px;
+    object-fit:;
+    margin-bottom:15px;
+}
+.maintainance-and-support-card h4{
+    color:#0A2A66;
+}
+
+.maintainance-and-support-card button{
+    background:#0A2A66;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.maintainance-and-support-card button:hover{
+    background:#F7941D;
+}
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+}
+
+
+
+</style>
+     <nav>
+        <div class="logo">
+            <img src="JOVINTECH LOGO.jpeg" alt="logo">
+            <h2>JOVINTECH</h2>
+        </div>
+        
+<div class="logo1">
+        <ul>
+            <li><a href="jovintech.html">Home</a></li>
+            <li><a href="about us jovintech.html">About Us</a></li>
+            <li><a href="services jovintech.html">Services</a></li>
+            <li><a href="cantact2.html">Contact</a></li>
+        </ul>
+</div>
+        <button>Powering tomorrow.secure today.</button>
+    </nav>
+
+   <section class="solar-services">
+    <h2>Our Solar Panel Solutions</h2>
+    <p>Choose the perfect solar panel for your home or business.</p>
+
+    <div class="solar-container">
+
+        <div class="solar-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\monocrystalline solar pannel.jpeg" alt="Monocrystalline">
+            <h3>Monocrystalline</h3>
+            <p>Highest efficiency and long lifespan. Perfect for homes with limited roof space.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="solar-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\polycristalline solar.webp" alt="Dome Camera">
+            <h3>Polycrystalline</h3>
+            <p>Affordable and reliable solar panels suitable for most installations.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="solar-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\thin film solar.webp" alt="Dome Camera">
+            <h3>Thin-Film</h3>
+            <p>Lightweight and flexible panels ideal for large commercial projects.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="solar-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\bifacial silar pannel.webp" alt="Dome Camera">
+            <h3>Bifacial</h3>
+            <p>Generates power from both sides for maximum energy production.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+    </div>
+</section>
+<section class="cctv-services">
+
+    <h2>Our CCTV Camera Solutions</h2>
+    <p>Protect your home and business with advanced surveillance systems.</p>
+
+    <div class="camera-container">
+
+        <div class="camera-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\dome camera.webp" alt="Dome Camera">
+            <h3>Dome Cameras</h3>
+            <p>Perfect for offices, shops and indoor security.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="camera-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\bullet camera.webp" alt="Bullet Camera">
+            <h3>Bullet Cameras</h3>
+            <p>Excellent for outdoor monitoring and long-distance viewing.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="camera-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\ptz camera.webp" alt="PTZ Camera">
+            <h3>PTZ Cameras</h3>
+            <p>Pan, Tilt and Zoom capabilities for large areas.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+        <div class="camera-card">
+            <img src="C:\Users\PC\OneDrive\Desktop\jovitech\smart ip camera.webp" alt="IP Camera">
+            <h3>Smart IP Cameras</h3>
+            <p>Remote viewing, motion detection and smart alerts.</p>
+            <a href="https://wa.me/254714409966" target="_blank"><button>Order</button></a>
+        </div>
+
+    </div>
+
+    <section class="maintainance-and-support-services">
+        <h2>Maintainance & Support</h2>
+        <h3> Keep Your System Running Efficiently</h3>
+        <p> At Jovintech, we provide reliable maintainance and support services for solar power systems and CCTV systems.Our team ensures that your equipment operates efficiently,safely and without interruptions.<P>
+            <h3>Our Maintainance Services Include:</h3>
+
+            <div class="maintainance-and-support-container">
+                <div class="maintainance-and-support-card">
+                    <img  src="Cleaning-Solar pannels.jpg" alt="pple cleaning">
+                 <h4>Solar panel cleaning and inspection</h4>
+                 <p> Dust, pollen, bird droppings, and debris block sunlight. Even a seemingly thin layer of grime can degrade your system's energy production by 10% to 20%. Physical inspections check for "hot spots" (areas overheating due to cell damage), micro-cracks in the glass, and loose racking mounts.<p>
+                    <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                        
+                    </div>
+                    <div class="maintainance-and-support-card">
+                        <img src="someone repaorong battery and inverter jovintech.jpeg"alt="Battery & inverter Checks">
+                        <h4>Battery & Inverter Checks</h4>
+                        <P>The inverter is the brain of your solar setup, converting DC power to usable AC power. Technicians check its heat dissipation, ventilation, and error logs. For batteries, they test voltage levels, state of health (SoH), and ensure the physical connections haven't corroded or loosened over time</P>
+                    <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                    </div>
+                    <div class="maintainance-and-support-card">
+                        <img src="cctv camera inspection and testing.jpg" alt="cctv camera inspection & testing">
+                        <h4>CCTV Camera Inspection & Testing</h4>
+                        <p>Security cameras are exposed to the elements 24/7. This service includes cleaning camera lenses, adjusting angles that may have shifted in high winds, checking infrared (IR) night-vision functionality, and inspecting the physical cabling and power supply boxes for signs of weather damage or pest chewing.</p>
+                        <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                    </div>
+                    <div class="maintainance-and-support-card">
+                        <img src= "system troubleshooting & Repairs.jpg"alt="system trouble shooting & repairs">
+                        <h4> System Troubleshooting & Repairs</h4>
+                        <p>specific component fails or underperforms, diagnostics are run to isolate the fault. This ensures that if a single solar string or camera goes dark, it is repaired or replaced before it affects the rest of the loop.</p>
+                        <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                    </div>
+                    <div class="maintainance-and-support-card">
+                        <img src="software and firmware updates.jpg"alt="software and firmware update">
+                        <h4> Software and firmware updates</h4>
+                        <p>Modern inverters, battery management systems (BMS), and CCTV Network Video Recorders (NVRs) run on complex software. Regular updates patch security vulnerabilities, improve energy conversion algorithms, and patch bugs that cause random system reboots.</p> 
+                        <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                    </div>
+                    <div class="maintainance-and-support-card">
+                        <img src="Perfomance Monitering.jpg" alt="performance Monitering">
+                        <h4> Performance Monitering</h4>
+                        <p>By analyzing historical data logs, technicians can spot trends—like a gradual dip in energy production that might point to a failing component rather than just a cloudy day.</p>
+                        <a href="https://wa.me/254714409966" target="_blank"> <button>Get service</button> </a>
+                    </div>
+                </div>
+            </section>
+                
+
+
+</section>
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>Jovintech</h3>
+            <p>
+                We provide reliable Solar Panel Installation,
+                CCTV Camera Installation, Maintenance and
+                Technical Support services.
+            </p>
+        </div>
+
+        <div class="footer-quick">
+            <h3>Quick Links</h3>
+              <ul>
+              <li>  <a href="#">Home</a> </li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="services jovintech.html">Services</a></li>
+                <li><a href="cantact2.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Our Services</h3>
+            <ul>
+                <li>Solar Panel </li>
+                <li>CCTV camera Installation</li>
+                <li>System Maintenance</li>
+                <li>Technical Support</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>📞 <a href="tel:2547714409966">+254 714409966</p></a>
+            <p>✉️ jovintech@gmail.com</p>
+            <p>📍 Kiambu,Thika,Kenya</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>©2026 Jovintech.</p>
+    </div>
+</footer>
+
+   
+
+</body>
+</html>
